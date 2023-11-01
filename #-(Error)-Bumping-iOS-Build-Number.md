@@ -10,7 +10,7 @@ If you're submitting your iOS app to App Store using the `eas submit` command, y
 
      Increment the value for the `expo.ios.buildNumber` key in `app.json`. Remember that this value must be a string. Optionally, commit this change. Then, build a new app archive with `eas build`. Wait for the build to finish.
 
-     [<img src="./assets/bumping-ios-build-number/01-bumping-ios-build-number.png" width="800" />](./assets/bumping-ios-build-number/01-ios-build-number-code.png)](https://github.com/expo/fyi/raw/main/assets/bumping-ios-build-number/01-bumping-ios-build-number.png)
+   ![image](https://github.com/MICU-ADMIN/probono/assets/145974295/ccb926a9-ed30-4e5a-b3de-250975bf44e4)
 
    - **If you are building a bare React Native app**
 
@@ -20,8 +20,9 @@ If you're submitting your iOS app to App Store using the `eas submit` command, y
 
 2. Run `eas submit --platform ios` to upload your app to App Store. Wait for the submission to complete.
 
-[<img src="./assets/bumping-ios-build-number/02-submitting.png" width="800" />](./assets/bumping-ios-build-number/02-submitting.png)
+![image](https://github.com/MICU-ADMIN/probono/assets/145974295/6e116743-2179-4da2-91b8-269014ef88a3)
 
 3. Wait for Apple to process your build. This may take about 5-10 minutes, depending on how busy Apple servers are. Then you can verify that the app has been submitted by visiting [App Store Connect](https://appstoreconnect.apple.com/apps).
 
-[<img src="./assets/bumping-ios-build-number/03-check-asc-page.png" width="800" />](./assets/bumping-ios-build-number/03-check-asc-page.png)
+![image](https://github.com/MICU-ADMIN/probono/assets/145974295/c5047c17-b07f-45b6-adb2-1962c952c9ea)
+![image](https://github.com/MICU-ADMIN/probono/assets/145974295/5874abce-dee0-496a-9b46-22d037e3d9d7)
