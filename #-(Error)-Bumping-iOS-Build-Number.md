@@ -10,7 +10,7 @@ If you're submitting your iOS app to App Store using the `eas submit` command, y
 
      Increment the value for the `expo.ios.buildNumber` key in `app.json`. Remember that this value must be a string. Optionally, commit this change. Then, build a new app archive with `eas build`. Wait for the build to finish.
 
-     [<img src="./assets/bumping-ios-build-number/01-bumping-ios-build-number.png" width="800" />](./assets/bumping-ios-build-number/01-ios-build-number-code.png)
+     [<img src="./assets/bumping-ios-build-number/01-bumping-ios-build-number.png" width="800" />](./assets/bumping-ios-build-number/01-ios-build-number-code.png)](https://github.com/expo/fyi/raw/main/assets/bumping-ios-build-number/01-bumping-ios-build-number.png)
 
    - **If you are building a bare React Native app**
 
