@@ -8,6 +8,10 @@ If you're submitting your iOS app to App Store using the `eas submit` command, y
 
 1. - **If you are building a managed Expo app**
 
+     Increment the value for the `app version` key in `app.json`. Remember that this value must be a string. Optionally, commit this change. Then, build a new app archive with `eas build`. Wait for the build to finish.
+
+or
+
      Increment the value for the `expo.ios.buildNumber` key in `app.json`. Remember that this value must be a string. Optionally, commit this change. Then, build a new app archive with `eas build`. Wait for the build to finish.
 
    ![image](https://github.com/MICU-ADMIN/probono/assets/145974295/ccb926a9-ed30-4e5a-b3de-250975bf44e4)
