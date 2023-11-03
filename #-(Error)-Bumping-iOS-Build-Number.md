@@ -6,7 +6,7 @@ If you're submitting your iOS app to App Store using the `eas submit` command, y
 
 ##  💡 Solution
 
-###  is important to know that if your project contains an android or ios folder this will be used as the reference point
+###  Important to know that if your project contains an android or ios folder this will be used as the reference point
 
 1. - **If you are building a managed Expo app**
 
