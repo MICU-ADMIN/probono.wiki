@@ -6,6 +6,8 @@ If you're submitting your iOS app to App Store using the `eas submit` command, y
 
 #### 💡 Solution
 
+** is important to know that if your project contains an android or ios folder this will be used as the reference point****
+
 1. - **If you are building a managed Expo app**
 
      Increment the value for the `app version` key in `app.json`. Remember that this value must be a string. Optionally, commit this change. Then, build a new app archive with `eas build`. Wait for the build to finish.
