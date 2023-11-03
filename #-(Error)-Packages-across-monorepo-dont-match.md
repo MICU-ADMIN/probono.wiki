@@ -12,25 +12,22 @@ Our recommended method for handling this problem is with @manypkg/cli - a CLI wh
 
 ### First, install @manypkg/cli in your root package.json:
 
-json
-Copy code
-{
+`{
   "dependencies": {
     "@manypkg/cli": "latest"
   }
-}
-Add a postinstall script in your root package.json to check and ensure that your dependencies match across repositories:
+}`
 
-json
-Copy code
-{
+Add a postinstall script in your root package.json to check and ensure that your dependencies match across repositories:
+`{
   "scripts": {
     "postinstall": "manypkg check"
   }
-}
+}`
+
+
 Additionally, you can run manypkg fix to automatically update and ensure matching dependencies throughout your repository.
 
-shell
-Copy code
-$ npx manypkg fix
+**shell**
+`$ npx manypkg fix`
 This setup will help you maintain consistent package versions across different workspaces in your monorepo.
